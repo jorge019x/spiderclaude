@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "values": [
+    {"name": "default window width", "group": "window", "value": 1100, "unit": "px", "source": "main.cjs DEFAULT_MAIN_WINDOW_SIZE"},
+    {"name": "default window height", "group": "window", "value": 780, "unit": "px", "source": "main.cjs DEFAULT_MAIN_WINDOW_SIZE"},
+    {"name": "minimum window width", "group": "window", "value": 400, "unit": "px", "source": "main.cjs MIN_MAIN_WINDOW_SIZE"},
+    {"name": "minimum window height", "group": "window", "value": 360, "unit": "px", "source": "main.cjs MIN_MAIN_WINDOW_SIZE"},
+    {"name": "default sidebar width", "group": "sidebar", "value": 256, "unit": "px", "source": "client main-C8BplcH2.js WN"},
+    {"name": "minimum sidebar width", "group": "sidebar", "value": 208, "unit": "px", "source": "client main-C8BplcH2.js KN"},
+    {"name": "sidebar max = window width minus", "group": "sidebar", "value": 640, "unit": "px", "source": "client main-C8BplcH2.js JN"},
+    {"name": "built-in themes", "group": "theme", "value": "t3-chat, grove, ocean, ember, iris (light+dark)", "source": "client index.html BUILT_IN_THEME_PALETTES"},
+    {"name": "dark fallback background", "group": "theme", "value": "#000000", "source": "client index.html SPLASH_COLORS"},
+    {"name": "dark fallback accent", "group": "theme", "value": "#818cf8", "source": "client index.html SPLASH_COLORS"},
+    {"name": "system backdrop attribute", "group": "window", "value": 38, "source": "DwmSetWindowAttribute call at 0x143387184"},
+    {"name": "Mica backdrop value", "group": "window", "value": 2, "source": "mov dword [r8],2 at 0x143387172"},
+    {"name": "backdrop materials", "group": "window", "value": "mica, acrylic, tabbed", "source": "string table 0x14ba12d80"},
+    {"name": "system backdrop on by default", "group": "window", "value": false, "source": "main.cjs sets no backgroundMaterial"},
+    {"name": "message queue while agent runs", "group": "agent", "value": true, "source": "client es-Cb599l1m.js 'Poner mensaje en cola'"},
+    {"name": "original has built-in local models", "group": "agent", "value": false, "source": "server dist: 0 mentions of ollama/lmstudio; OpenCode only"},
+    {"name": "Ollama default address", "group": "local models", "value": "http://localhost:11434", "source": "server-CEv32-zf.mjs mentions port 11434 once"},
+    {"name": "LM Studio default address", "group": "local models", "value": "http://localhost:1234/v1", "estimated": true},
+    {"name": "history sent to local models", "group": "local models", "value": 30, "unit": "messages", "estimated": true},
+    {"name": "git refresh interval", "group": "changes", "value": 6, "unit": "s", "estimated": true},
+    {"name": "enter sends, shift+enter new line", "group": "controls", "value": true, "estimated": true},
+    {"name": "agent command", "group": "agent", "value": "claude -p --model {model} --effort {effort}", "source": "server-CEv32-zf.mjs runClaudeCommand"}
+  ]
+}

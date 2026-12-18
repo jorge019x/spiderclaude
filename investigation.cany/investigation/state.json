@@ -1,0 +1,20 @@
+{
+  "revision": 2,
+  "brief": null,
+  "plan": [],
+  "hypotheses": [],
+  "findings": [
+    {
+      "id": "fnd_1",
+      "statement": "T3 Code is an Electron shell; its UI is a React web client in server.asar (apps/server/dist/client). Main window default 1100x780, min 400x360 (main.cjs). Sidebar width default 256px, min 208px, max = window width - 640 (main-C8BplcH2.js WN/KN/JN). Built-in themes t3-chat, grove, ocean, ember, iris, each light/dark, with roles background/foreground/accent/chrome; custom themes add canvas/text/accent/chrome colors (index.html).",
+      "evidence_ids": [
+        "ev_3bc4787f9382c9a81f6bc75b1aaca9374370bd948becfdc46166d63ff6be1a20",
+        "ev_d99e1615534bb1e01f5e95a80210331abce8f039139b63c87352e31a126b2175",
+        "ev_160017704113a1d9dce0313cc3f4456a33246a215b37b99621086cc2fc0ee36a"
+      ],
+      "confidence": "observed"
+    }
+  ],
+  "handoff": "Built Glass Code (Rust/eframe 0.32) in app/: liquid-glass sidebar/composer/terminal/right panel (frosted blur of image wallpaper), threads+projects, agent via `claude -p --model {model} --effort {effort} {access}` on stdin (demo mode if claude missing), terminal, files/notes panel, Personalizar window (themes from original oklch palettes, every colour, glass sliders, wallpaper solid/blobs/image/GIF, stickers with animations front/behind, per-button icon/text/image/shape/colour/visibility, sections/texts/sizes), edit mode for dragging stickers and clicking buttons to edit, export/import design. Config in %APPDATA%/GlassCode. Checks: build + screenshot pass; mechanics unverified at runtime. Trap: never round-trip sources through PowerShell Get-Content (ANSI) — it mangled UTF-8 once. Original's UI lives in server.asar apps/server/dist/client; extracted copies in %TEMP%\\craft-anything-extract-*.",
+  "updated": "2026-12-17T20:56:15Z"
+}

@@ -1,0 +1,100 @@
+{
+  "version": 5,
+  "name": "T3 Code (Beta)",
+  "request": "Hacer mi propia versión de esta app, combinando elementos mejores como una interfaz con liquid glass de apple, y pueda ser personalizable para poder modificar botones, ventanas, secciones para ponerle cosas de tu gusto como tu personaje favorito con imagenes, gifs, animaciones, etc para que se pueda personalizarla visualmente al 100",
+  "target": {
+    "kind": "local",
+    "path": "C:\\Users\\maste\\AppData\\Local\\Programs\\t3code\\T3 Code (Beta).exe"
+  },
+  "stack": "Rust + egui (eframe)",
+  "status": "ready",
+  "note": "Ready: 2 of 3 checks pass; 1 comparison remains unverified.",
+  "created_ms": 1797539923179,
+  "updated_ms": 1797569169434,
+  "checks": [
+    {
+      "round": 1,
+      "check": "build",
+      "passed": true,
+      "similarity": null,
+      "note": "Build succeeded.",
+      "artifacts": [],
+      "at_ms": 1797568551129
+    },
+    {
+      "round": 1,
+      "check": "app-screenshot",
+      "passed": true,
+      "similarity": null,
+      "note": "The program starts and draws (1100×780).",
+      "artifacts": [
+        "checks\\round-0\\screenshot.png"
+      ],
+      "at_ms": 1797568552228
+    },
+    {
+      "round": 1,
+      "check": "mechanics",
+      "passed": true,
+      "similarity": null,
+      "note": "app/mechanics.json has 16 values (15 with a source, 1 estimated). The sheet is readable; its behavior is unverified. No runtime measurement was compared with these values. A source literal or a core-loop self-test alone cannot establish that the build uses them.",
+      "artifacts": [],
+      "at_ms": 1797568552229,
+      "unknowns": [
+        "Mechanics behavior has not been measured against app/mechanics.json."
+      ]
+    },
+    {
+      "round": 2,
+      "check": "build",
+      "passed": true,
+      "similarity": null,
+      "note": "Build succeeded.",
+      "artifacts": [],
+      "at_ms": 1797569163583
+    },
+    {
+      "round": 2,
+      "check": "app-screenshot",
+      "passed": true,
+      "similarity": null,
+      "note": "The program starts and draws (1100×780).",
+      "artifacts": [
+        "checks\\round-0\\screenshot.png"
+      ],
+      "at_ms": 1797569164603
+    },
+    {
+      "round": 2,
+      "check": "mechanics",
+      "passed": true,
+      "similarity": null,
+      "note": "app/mechanics.json has 22 values (18 with a source, 4 estimated). The sheet is readable; its behavior is unverified. No runtime measurement was compared with these values. A source literal or a core-loop self-test alone cannot establish that the build uses them.",
+      "artifacts": [],
+      "at_ms": 1797569164604,
+      "unknowns": [
+        "Mechanics behavior has not been measured against app/mechanics.json."
+      ]
+    }
+  ],
+  "agent_session": "ae73ecad-4229-4605-a0f9-5fb9d0b4bb28",
+  "agent_session_by": "claude-code",
+  "agent_session_deep": true,
+  "capture_deep": true,
+  "allowed_actions": [
+    "tool:native_window_capture"
+  ],
+  "last_reply": "Now rewrite the agent runner with jobs, local-model streaming and git info.Now a small renderer for formatted replies (code blocks, headings, lists, bold, inline code).Now the app edits, section by section.Now the send logic with providers and queue.Now the changes tab, new messages rendering, and composer queue/model menu.Casi compila; arreglo un último detalle.Compila. Pruebo cómo se ve un hilo con respuesta formateada.Se ve bien. Actualizo la hoja de reglas y hago la comprobación final.Small fix: two of the suggestion icons show as empty boxes; I swap them for symbols the font has.La app original no tiene modelos locales propios (solo de forma indirecta, a través de otra herramienta llamada OpenCode), así que ahora puedes chatear con modelos de tu computadora usando Ollama o LM Studio: se eligen desde el botón del modelo o en ⚙ Ajustes. También agregué funciones de la original: usar Codex, poner mensajes en cola mientras el agente trabaja, y un panel \"Cambios\" con la rama y lo que cambió en tu proyecto. Mejoré la interfaz con respuestas con formato (títulos, listas, bloques de código con \"Copiar\") y sugerencias rápidas en la pantalla de inicio. La app compila y se abre bien, pero no probé respuestas reales de un modelo local, de Codex ni de Claude Code, ni el panel \"Cambios\" con un proyecto real; solo vi cómo se dibuja un hilo de ejemplo.",
+  "asset_budget_usd": 5.0,
+  "generate_assets": false,
+  "approvals": {
+    "web": "allow",
+    "commands": "allow",
+    "outside_files": "allow",
+    "publish": "allow",
+    "delete_outside": "allow",
+    "system": "allow",
+    "other_tools": "allow"
+  },
+  "decompiled": true
+}

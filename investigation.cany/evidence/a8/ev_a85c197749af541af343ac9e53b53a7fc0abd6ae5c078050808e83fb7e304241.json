@@ -1,0 +1,163 @@
+{
+  "id": "ev_a85c197749af541af343ac9e53b53a7fc0abd6ae5c078050808e83fb7e304241",
+  "subject": {
+    "kind": "pe",
+    "sha256": "2b49dc63861c162674c35af4c6dba8b998eb749b467efca8e37d83f00f0903be",
+    "name": "T3 Code (Beta).exe"
+  },
+  "operation": "native_strings_find",
+  "params": {
+    "case_sensitive": false,
+    "limit": 30,
+    "mode": "regex",
+    "offset": 0,
+    "pattern": "^(backgroundMaterial|titleBarOverlay|minHeight|acrylic|mica|tabbed|roundedCorners|backgroundColor)$"
+  },
+  "result": {
+    "matches": [
+      {
+        "address": "0x14ba12db8",
+        "references": [
+          {
+            "from": "0x14ba12d88",
+            "function": null
+          }
+        ],
+        "section": ".rdata",
+        "text": "acrylic"
+      },
+      {
+        "address": "0x14ba12dc0",
+        "references": [
+          {
+            "from": "0x14ba12d98",
+            "function": null
+          }
+        ],
+        "section": ".rdata",
+        "text": "mica"
+      },
+      {
+        "address": "0x14ba12dc8",
+        "references": [
+          {
+            "from": "0x14ba12da8",
+            "function": null
+          }
+        ],
+        "section": ".rdata",
+        "text": "tabbed"
+      },
+      {
+        "address": "0x14ba12e40",
+        "references": [
+          {
+            "from": "0x14ba12d40",
+            "function": null
+          },
+          {
+            "from": "0x14d75a288",
+            "function": null
+          }
+        ],
+        "section": ".rdata",
+        "text": "backgroundColor"
+      },
+      {
+        "address": "0x14ba2ca70",
+        "references": [
+          {
+            "from": "0x14ba2c600",
+            "function": null
+          }
+        ],
+        "section": ".rdata",
+        "text": "backgroundMaterial"
+      },
+      {
+        "address": "0x14ba2cab0",
+        "references": [
+          {
+            "from": "0x14ba2c6d8",
+            "function": null
+          }
+        ],
+        "section": ".rdata",
+        "text": "titleBarOverlay"
+      },
+      {
+        "address": "0x14ba2cae0",
+        "references": [
+          {
+            "from": "0x14ba2c718",
+            "function": null
+          },
+          {
+            "from": "0x14e00f250",
+            "function": null
+          }
+        ],
+        "section": ".rdata",
+        "text": "minHeight"
+      },
+      {
+        "address": "0x14ba3d690",
+        "references": [
+          {
+            "from": "0x14ba3d408",
+            "function": null
+          }
+        ],
+        "section": ".rdata",
+        "text": "roundedCorners"
+      },
+      {
+        "address": "0x14ba74fcd",
+        "references": [],
+        "section": ".rdata",
+        "text": "backgroundColor"
+      },
+      {
+        "address": "0x14ba90059",
+        "references": [],
+        "section": ".rdata",
+        "text": "minHeight"
+      },
+      {
+        "address": "0x14ba9021d",
+        "references": [],
+        "section": ".rdata",
+        "text": "roundedCorners"
+      },
+      {
+        "address": "0x14ba9030f",
+        "references": [],
+        "section": ".rdata",
+        "text": "backgroundMaterial"
+      }
+    ],
+    "total": 12
+  },
+  "summary": "12 strings match \"^(backgroundMaterial|titleBarOverlay|minHeight|acrylic|mica|tabbed|roundedCorners|backgroundColor)$\".",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "data_sections_only",
+      "message": "only strings stored in the file are searched (absence is not proof)"
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 12,
+    "total": 12
+  },
+  "locations": [],
+  "links": []
+}

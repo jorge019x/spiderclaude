@@ -1,0 +1,17 @@
+{
+  "id": "unk_2a6e745577c3b52a",
+  "revision": 2,
+  "question": "Exact on-screen look of the original (no screenshot of the running app exists; layout rebuilt from code and strings).",
+  "severity": "medium",
+  "domain": "ui",
+  "status": "resolved",
+  "probes": [
+    "native_window_capture of T3 Code (Beta).exe",
+    "picture from the person in reference/"
+  ],
+  "evidence_for": [
+    "ev_b6f681a72de347dbbe709a95cfc07df0344aee5cc657be7412bd378f1ffa99d9"
+  ],
+  "evidence_against": [],
+  "resolution": "Captured the running original at 1095x781: black background, left sidebar (~256px) with app name, Search, add-project and new-thread icons, 'No threads yet', bottom icon row; top breadcrumb 'No project / New thread' with panel toggles; centered 'What should we work on?' heading, composer with placeholder, attach, model 'Opus 5.5 Medium', mic, round send button, 'Full access' under it."
+}

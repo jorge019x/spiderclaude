@@ -1,0 +1,302 @@
+{
+  "id": "ev_b9bcc6d1070d53c8a4e507d0a69ef846cb17680f4d3e34245d327f7eedd88f0c",
+  "subject": {
+    "kind": "pe",
+    "sha256": "2b49dc63861c162674c35af4c6dba8b998eb749b467efca8e37d83f00f0903be",
+    "name": "T3 Code (Beta).exe"
+  },
+  "operation": "core_overview_show",
+  "params": {},
+  "result": {
+    "architecture": "x86_64",
+    "bits": 64,
+    "counts": {
+      "basic_blocks": 1162877,
+      "cross_references": 1674906,
+      "exports": 3244,
+      "functions": 41259,
+      "functions_with_generated_names": 38867,
+      "imports": 1284,
+      "instructions": 5997750,
+      "jump_tables": 1865,
+      "strings": 200681,
+      "symbols": 0
+    },
+    "discovered_by": {
+      "entry_point": 1,
+      "export": 2391,
+      "function_starts": 38867
+    },
+    "endianness": "little",
+    "entry_point": "0x143030400",
+    "file": "T3 Code (Beta).exe",
+    "format": "pe",
+    "image_base": "0x140000000",
+    "info": {
+      "linker_version": "14.0",
+      "pdb_path": "electron.exe.pdb",
+      "subsystem": "windows-gui",
+      "timestamp": "1793316851",
+      "tls_callbacks": "0x140adfa80, 0x14302f2e0, 0x141457020, 0x14302f360, 0x1416f6c60, 0x1417f2170"
+    },
+    "kind": "executable",
+    "libraries": [
+      "CRYPT32.dll",
+      "DWrite.dll",
+      "KERNEL32.dll",
+      "VERSION.dll",
+      "WINMM.dll",
+      "WS2_32.dll",
+      "ntdll.dll",
+      "ffmpeg.dll",
+      "COMCTL32.dll",
+      "UIAutomationCore.DLL",
+      "WTSAPI32.dll",
+      "ADVAPI32.dll",
+      "dbghelp.dll",
+      "GDI32.dll",
+      "OLEAUT32.dll",
+      "SHELL32.dll",
+      "SHLWAPI.dll",
+      "USER32.dll",
+      "ole32.dll",
+      "CRYPTUI.dll",
+      "dwmapi.dll",
+      "api-ms-win-core-winrt-string-l1-1-0.dll",
+      "api-ms-win-core-handle-l1-1-0.dll",
+      "IPHLPAPI.DLL",
+      "api-ms-win-core-winrt-l1-1-0.dll",
+      "SETUPAPI.dll",
+      "RPCRT4.dll",
+      "pdh.dll",
+      "PROPSYS.dll",
+      "d3d11.dll",
+      "dxgi.dll",
+      "MMDevAPI.DLL",
+      "MF.dll",
+      "MFPlat.DLL",
+      "MFReadWrite.dll",
+      "wevtapi.dll",
+      "OLEACC.dll",
+      "HID.DLL",
+      "WINTRUST.dll",
+      "api-ms-win-shcore-scaling-l1-1-1.dll",
+      "api-ms-win-power-base-l1-1-0.dll",
+      "api-ms-win-core-realtime-l1-1-1.dll",
+      "USERENV.dll",
+      "ncrypt.dll",
+      "WINSPOOL.DRV",
+      "tbs.dll",
+      "UxTheme.dll",
+      "d3d12.dll",
+      "dcomp.dll",
+      "api-ms-win-core-synch-l1-2-0.dll",
+      "bcryptprimitives.dll",
+      "Secur32.dll",
+      "CFGMGR32.dll",
+      "COMDLG32.dll",
+      "WINHTTP.dll",
+      "urlmon.dll",
+      "bthprops.cpl",
+      "WINUSB.DLL",
+      "dhcpcsvc.DLL"
+    ],
+    "mitigations": {
+      "canary": false,
+      "code_signature": null,
+      "control_flow_guard": true,
+      "encrypted": null,
+      "fortify": null,
+      "high_entropy_va": true,
+      "no_seh": false,
+      "nx": true,
+      "pie": true,
+      "relro": null,
+      "stripped": true
+    },
+    "section_count": 15,
+    "segments": [
+      {
+        "end": "0x14b6f65a3",
+        "entropy": 6.473899841308594,
+        "kind": "code",
+        "name": ".text",
+        "perms": "r-x",
+        "size": 191845795,
+        "start": "0x140001000"
+      },
+      {
+        "end": "0x14e276cb0",
+        "entropy": 6.087649345397949,
+        "kind": "rodata",
+        "name": ".rdata",
+        "perms": "r--",
+        "size": 45612208,
+        "start": "0x14b6f7000"
+      },
+      {
+        "end": "0x14e51a5a0",
+        "entropy": 3.9909183979034424,
+        "kind": "data",
+        "name": ".data",
+        "perms": "rw-",
+        "size": 2766240,
+        "start": "0x14e277000"
+      },
+      {
+        "end": "0x14ea71410",
+        "entropy": 6.965610504150391,
+        "kind": "rodata",
+        "name": ".pdata",
+        "perms": "r--",
+        "size": 5596176,
+        "start": "0x14e51b000"
+      },
+      {
+        "end": "0x14ea72078",
+        "entropy": 3.053705930709839,
+        "kind": "rodata",
+        "name": ".eh_fram",
+        "perms": "r--",
+        "size": 120,
+        "start": "0x14ea72000"
+      },
+      {
+        "end": "0x14ea73100",
+        "entropy": 0.0,
+        "kind": "data",
+        "name": ".fptable",
+        "perms": "rw-",
+        "size": 256,
+        "start": "0x14ea73000"
+      },
+      {
+        "end": "0x14ea751c0",
+        "entropy": 4.593818187713623,
+        "kind": "code",
+        "name": ".rodata",
+        "perms": "r-x",
+        "size": 4544,
+        "start": "0x14ea74000"
+      },
+      {
+        "end": "0x14ea7685a",
+        "entropy": 0.2147788554430008,
+        "kind": "data",
+        "name": ".tls",
+        "perms": "rw-",
+        "size": 2138,
+        "start": "0x14ea76000"
+      },
+      {
+        "end": "0x14ea77038",
+        "entropy": 0.7681975960731506,
+        "kind": "data",
+        "name": "CPADinfo",
+        "perms": "rw-",
+        "size": 56,
+        "start": "0x14ea77000"
+      },
+      {
+        "end": "0x14ea791f1",
+        "entropy": 6.05009126663208,
+        "kind": "code",
+        "name": "LZMADEC",
+        "perms": "r-x",
+        "size": 4593,
+        "start": "0x14ea78000"
+      },
+      {
+        "end": "0x14ea7a1f4",
+        "entropy": 4.4506964683532715,
+        "kind": "rodata",
+        "name": "_RDATA",
+        "perms": "r--",
+        "size": 500,
+        "start": "0x14ea7a000"
+      },
+      {
+        "end": "0x14ea7b78b",
+        "entropy": 6.32033109664917,
+        "kind": "code",
+        "name": "malloc_h",
+        "perms": "r-x",
+        "size": 1931,
+        "start": "0x14ea7b000"
+      },
+      {
+        "end": "0x14ea7c0b3",
+        "entropy": 0.0,
+        "kind": "rodata",
+        "name": "prot",
+        "perms": "r--",
+        "size": 179,
+        "start": "0x14ea7c000"
+      },
+      {
+        "end": "0x14eaa05a2",
+        "entropy": 6.017982006072998,
+        "kind": "rodata",
+        "name": ".rsrc",
+        "perms": "r--",
+        "size": 144802,
+        "start": "0x14ea7d000"
+      },
+      {
+        "end": "0x14ebcca24",
+        "entropy": 5.484677791595459,
+        "kind": "other",
+        "name": ".reloc",
+        "perms": "r--",
+        "size": 1227300,
+        "start": "0x14eaa1000"
+      }
+    ],
+    "toolchain_hints": [],
+    "warnings": []
+  },
+  "summary": "PE (Windows) executable for x86_64 with 41259 functions, 200681 strings, 1284 imports from 59 libraries. Function discovery stopped at an analysis limit, so the function list is incomplete.",
+  "confidence": "derived",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "strings_capped",
+      "message": "kept the first 200000 strings"
+    },
+    {
+      "code": "instruction_limit",
+      "message": "function discovery stopped after 6000000 instructions; the function list is incomplete and some code is not analysed"
+    },
+    {
+      "code": "indirect_jumps_unresolved",
+      "message": "1153 indirect jumps could not be resolved; code they reach may be missing"
+    },
+    {
+      "code": "stripped_binary",
+      "message": "no local symbols: most function names are generated (sub_…)"
+    },
+    {
+      "code": "static_analysis_only",
+      "message": "functions reached only through computed pointers or at run time may be missing; absence is not proof"
+    }
+  ],
+  "coverage": {
+    "status": "partial",
+    "examined": 1,
+    "total": 1
+  },
+  "locations": [
+    {
+      "kind": "address",
+      "value": "0x143030400",
+      "label": "entry point"
+    }
+  ],
+  "links": []
+}

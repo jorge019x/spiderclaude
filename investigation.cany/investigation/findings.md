@@ -1,0 +1,3 @@
+# Findings
+
+- **fnd_1** T3 Code is an Electron shell; its UI is a React web client in server.asar (apps/server/dist/client). Main window default 1100x780, min 400x360 (main.cjs). Sidebar width default 256px, min 208px, max = window width - 640 (main-C8BplcH2.js WN/KN/JN). Built-in themes t3-chat, grove, ocean, ember, iris, each light/dark, with roles background/foreground/accent/chrome; custom themes add canvas/text/accent/chrome colors (index.html). (Seen it; evidence: ev_3bc4787f9382c9a81f6bc75b1aaca9374370bd948becfdc46166d63ff6be1a20, ev_d99e1615534bb1e01f5e95a80210331abce8f039139b63c87352e31a126b2175, ev_160017704113a1d9dce0313cc3f4456a33246a215b37b99621086cc2fc0ee36a)

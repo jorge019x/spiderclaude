@@ -1,0 +1,54 @@
+{
+  "id": "ev_aad26b8c37a4033fe5a33f41488eba6f6f6ded9a8ab38b8407a879b5b72f430c",
+  "subject": {
+    "kind": "pe",
+    "sha256": "2b49dc63861c162674c35af4c6dba8b998eb749b467efca8e37d83f00f0903be",
+    "name": "T3 Code (Beta).exe"
+  },
+  "operation": "native_xrefs_list",
+  "params": {
+    "address": "0x14ba12d88",
+    "limit": 200,
+    "offset": 0
+  },
+  "result": {
+    "address": "0x14ba12d88",
+    "name": null,
+    "references_from": [
+      {
+        "kind": "string",
+        "name": null,
+        "to": "0x14ba12db8"
+      }
+    ],
+    "references_to": [],
+    "total_to": 0
+  },
+  "summary": "0x14ba12d88 is referenced from 0 places and refers to 1.",
+  "confidence": "derived",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "static_references",
+      "message": "references made through computed pointers at run time are not seen"
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 0,
+    "total": 0
+  },
+  "locations": [
+    {
+      "kind": "address",
+      "value": "0x14ba12d88"
+    }
+  ],
+  "links": []
+}

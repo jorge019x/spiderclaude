@@ -1,0 +1,42 @@
+{
+  "id": "ev_f14f310206a66a9c3faa09f6dd45e7fc8b7d97d2d25994c507dddd197ccbfedd",
+  "subject": {
+    "kind": "pe",
+    "sha256": "2b49dc63861c162674c35af4c6dba8b998eb749b467efca8e37d83f00f0903be",
+    "name": "T3 Code (Beta).exe"
+  },
+  "operation": "native_name_xrefs_list",
+  "params": {
+    "name": "DwmSetWindowAttribute"
+  },
+  "result": {
+    "address": "0x14e3c8b48",
+    "also_via": [],
+    "found": true,
+    "name": "DwmSetWindowAttribute",
+    "references": []
+  },
+  "summary": "DwmSetWindowAttribute (0x14e3c8b48) is referenced from 0 places.",
+  "confidence": "derived",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [],
+  "coverage": {
+    "status": "complete",
+    "examined": 1,
+    "total": 1
+  },
+  "locations": [
+    {
+      "kind": "address",
+      "value": "0x14e3c8b48",
+      "label": "DwmSetWindowAttribute"
+    }
+  ],
+  "links": []
+}

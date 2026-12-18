@@ -1,0 +1,49 @@
+{
+  "id": "ev_3bc4787f9382c9a81f6bc75b1aaca9374370bd948becfdc46166d63ff6be1a20",
+  "subject": {
+    "kind": "asar",
+    "sha256": "061ad6b147332a20af923c9a2a8f7ec97868912e6eba9c861cf58819fd82af07",
+    "name": "server.asar"
+  },
+  "operation": "core_archive_extract",
+  "params": {
+    "max_bytes": 4294967296,
+    "max_files": 100000,
+    "path": "C:\\Users\\maste\\AppData\\Local\\Programs\\t3code\\resources\\server.asar"
+  },
+  "result": {
+    "bytes_written": 405703316,
+    "contradictions": [],
+    "files_written": 4258,
+    "output_directory": "C:\\Users\\maste\\AppData\\Local\\Temp\\craft-anything-extract-eaa22f2a160ed55b",
+    "skipped": []
+  },
+  "summary": "Extracted 4258 files (405703316 bytes) from server.asar into C:\\Users\\maste\\AppData\\Local\\Temp\\craft-anything-extract-eaa22f2a160ed55b.",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "nested_not_extracted",
+      "message": "Archives inside the archive are written as files, not unpacked; run core_archive_extract on them."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 4258,
+    "total": 4258
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "C:\\Users\\maste\\AppData\\Local\\Temp\\craft-anything-extract-eaa22f2a160ed55b",
+      "label": "output folder"
+    }
+  ],
+  "links": []
+}

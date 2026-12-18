@@ -1,0 +1,42 @@
+{
+  "id": "ev_e5d41b56efaaf2dd5b8208603605fc5eb745712162211ae1c50558a18b939d49",
+  "subject": {
+    "kind": "pe",
+    "sha256": "2b49dc63861c162674c35af4c6dba8b998eb749b467efca8e37d83f00f0903be",
+    "name": "T3 Code (Beta).exe"
+  },
+  "operation": "native_bytes_show",
+  "params": {
+    "address": "0x143a29660",
+    "length": 128
+  },
+  "result": {
+    "address": "0x143a29660",
+    "ascii": ".|$0L..A.....A..........H.L$@H..$?..A.'....1\\..L......../H...O@z.H..f...f...$`...1.H..$`...H....l.....x.L..$t...H...&...A.......",
+    "file_offset": 60984416,
+    "hex": "8d7c24304c89f941b89206000041b901000000e8c8df13fd488d4c2440488d15243f010841b827000000e8315cccfe4c89f9e8e9a5b3fceb2f4889f1e84f407afd4889c7660fefc0660f7f84246001000031db488d9424600100004889f9ff156cf4990a85c078824c8d8424740100004889f9ba2600000041b904000000ff15",
+    "length": 128
+  },
+  "summary": "128 bytes at 0x143a29660.",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [],
+  "coverage": {
+    "status": "complete",
+    "examined": 128,
+    "total": 128
+  },
+  "locations": [
+    {
+      "kind": "address",
+      "value": "0x143a29660"
+    }
+  ],
+  "links": []
+}

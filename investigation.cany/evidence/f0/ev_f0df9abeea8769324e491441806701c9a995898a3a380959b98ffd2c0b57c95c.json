@@ -1,0 +1,59 @@
+{
+  "id": "ev_f0df9abeea8769324e491441806701c9a995898a3a380959b98ffd2c0b57c95c",
+  "subject": {
+    "kind": "pe",
+    "sha256": "2b49dc63861c162674c35af4c6dba8b998eb749b467efca8e37d83f00f0903be",
+    "name": "T3 Code (Beta).exe"
+  },
+  "operation": "native_bytes_find",
+  "params": {
+    "encoding": "both",
+    "limit": 20,
+    "offset": 0,
+    "path": null,
+    "pattern": "41 B9 04 00 00 00 BA 26 00 00 00",
+    "text": null
+  },
+  "result": {
+    "file_size": 245843632,
+    "limit": 20,
+    "match_cap_reached": false,
+    "matches": [],
+    "native_container": "pe",
+    "offset": 0,
+    "path": "C:\\Users\\maste\\AppData\\Local\\Programs\\t3code\\T3 Code (Beta).exe",
+    "searched_for": [
+      {
+        "kind": "pattern",
+        "length": 11
+      }
+    ],
+    "total_matches": 0
+  },
+  "summary": "0 match(es) for pattern in T3 Code (Beta).exe.",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "file_bytes_only",
+      "message": "The file's bytes are searched as stored: compressed, encrypted or packed regions and data built at run time are not seen, so no match is not proof of absence."
+    },
+    {
+      "code": "unmapped_regions",
+      "message": "Matches in headers, overlays or debug data that are not loaded into memory have no virtual address."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 0,
+    "total": 0
+  },
+  "locations": [],
+  "links": []
+}

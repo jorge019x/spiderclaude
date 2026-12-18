@@ -1,0 +1,66 @@
+{
+  "id": "ev_ba212ff835d5b8647e9caa823bd7921ee1badb183ff22733f98405189f7c36e8",
+  "subject": {
+    "kind": "pe",
+    "sha256": "2b49dc63861c162674c35af4c6dba8b998eb749b467efca8e37d83f00f0903be",
+    "name": "T3 Code (Beta).exe"
+  },
+  "operation": "core_feature_find",
+  "params": {
+    "case_sensitive": false,
+    "query": "backgroundMaterial"
+  },
+  "result": {
+    "case_sensitive": false,
+    "function_names": [],
+    "functions": [],
+    "imports": [],
+    "query": "backgroundMaterial",
+    "strings": [
+      {
+        "address": "0x14ba128b0",
+        "references": [],
+        "text": "setBackgroundMaterial"
+      },
+      {
+        "address": "0x14ba2ca70",
+        "references": [
+          {
+            "from": "0x14ba2c600",
+            "function": null,
+            "kind": "string"
+          }
+        ],
+        "text": "backgroundMaterial"
+      },
+      {
+        "address": "0x14ba9030f",
+        "references": [],
+        "text": "backgroundMaterial"
+      }
+    ],
+    "truncated": false
+  },
+  "summary": "\"backgroundMaterial\": 3 matching strings, 0 matching function names, 0 matching imports; 0 functions involved.",
+  "confidence": "derived",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "no_match",
+      "message": "nothing matched; the text may be built at run time, encrypted, or come from a resource file (absence is not proof)"
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 1,
+    "total": 1
+  },
+  "locations": [],
+  "links": []
+}

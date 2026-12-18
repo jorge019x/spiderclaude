@@ -1,0 +1,16 @@
+{
+  "id": "unk_3079e884e7de0ef1",
+  "revision": 2,
+  "question": "How the original talks to AI agents (Codex/Claude/Cursor providers via its local server); rebuild runs a configurable command line (default `claude -p`) instead.",
+  "severity": "low",
+  "domain": "behaviour",
+  "status": "resolved",
+  "probes": [
+    "read server.asar provider adapters"
+  ],
+  "evidence_for": [
+    "ev_3bc4787f9382c9a81f6bc75b1aaca9374370bd948becfdc46166d63ff6be1a20"
+  ],
+  "evidence_against": [],
+  "resolution": "server-CEv32-zf.mjs runClaudeCommand spawns `claude -p [--input-format stream-json --output-format stream-json --verbose | --output-format json] --json-schema … --model <m> [--effort <e>] --settings …`; Codex goes through `codex app-server`. Rebuild runs `claude -p --model {model} --effort {effort} {access}` with the prompt on stdin (plain text output, no JSON schema / Codex / Cursor drivers)."
+}

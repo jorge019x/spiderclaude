@@ -1,0 +1,42 @@
+{
+  "id": "ev_d5a0d04118688c868467315ca2ae8a26c896d31586e3e3aa9df4b66966ca11ca",
+  "subject": {
+    "kind": "pe",
+    "sha256": "2b49dc63861c162674c35af4c6dba8b998eb749b467efca8e37d83f00f0903be",
+    "name": "T3 Code (Beta).exe"
+  },
+  "operation": "native_function_find",
+  "params": {
+    "address": "0x14338717a"
+  },
+  "result": {
+    "address": "0x14338717a",
+    "function": null,
+    "reason": "not inside any discovered function"
+  },
+  "summary": "0x14338717a isn't inside a known function.",
+  "confidence": "derived",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "not_found",
+      "message": "the address may be in code the engine didn't discover (absence is not proof)"
+    }
+  ],
+  "coverage": {
+    "status": "unknown"
+  },
+  "locations": [
+    {
+      "kind": "address",
+      "value": "0x14338717a"
+    }
+  ],
+  "links": []
+}

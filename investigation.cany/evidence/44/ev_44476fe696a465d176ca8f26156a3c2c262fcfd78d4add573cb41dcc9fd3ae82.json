@@ -1,0 +1,64 @@
+{
+  "id": "ev_44476fe696a465d176ca8f26156a3c2c262fcfd78d4add573cb41dcc9fd3ae82",
+  "subject": {
+    "kind": "pe",
+    "sha256": "2b49dc63861c162674c35af4c6dba8b998eb749b467efca8e37d83f00f0903be",
+    "name": "T3 Code (Beta).exe"
+  },
+  "operation": "native_strings_find",
+  "params": {
+    "case_sensitive": false,
+    "limit": 20,
+    "mode": "literal",
+    "offset": 0,
+    "pattern": "minWidth"
+  },
+  "result": {
+    "matches": [
+      {
+        "address": "0x14ba2cad0",
+        "references": [
+          {
+            "from": "0x14ba2c708",
+            "function": null
+          },
+          {
+            "from": "0x14e00f1f0",
+            "function": null
+          }
+        ],
+        "section": ".rdata",
+        "text": "minWidth"
+      },
+      {
+        "address": "0x14ba9002f",
+        "references": [],
+        "section": ".rdata",
+        "text": "minWidthC"
+      }
+    ],
+    "total": 2
+  },
+  "summary": "2 strings match \"minWidth\".",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "data_sections_only",
+      "message": "only strings stored in the file are searched (absence is not proof)"
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 2,
+    "total": 2
+  },
+  "locations": [],
+  "links": []
+}
